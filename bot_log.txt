@@ -1,0 +1,387 @@
+2025-08-13 18:54:59 - ⚠️ Lỗi xử lý dữ liệu WebSocket: no such table: sessions
+2025-08-13 18:56:16 - ⚠️ Lỗi xử lý dữ liệu WebSocket: no such table: sessions
+2025-08-13 18:57:22 - ⚠️ Lỗi xử lý dữ liệu WebSocket: no such table: sessions
+2025-08-13 18:58:34 - ⚠️ Lỗi xử lý dữ liệu WebSocket: no such table: sessions
+2025-08-13 18:59:40 - ⚠️ Lỗi xử lý dữ liệu WebSocket: no such table: sessions
+2025-08-13 19:00:52 - ⚠️ Lỗi xử lý dữ liệu WebSocket: no such table: sessions
+2025-08-13 19:01:59 - ⚠️ Lỗi xử lý dữ liệu WebSocket: no such table: sessions
+2025-08-13 19:03:10 - ⚠️ Lỗi xử lý dữ liệu WebSocket: no such table: sessions
+2025-08-13 19:04:22 - ⚠️ Lỗi xử lý dữ liệu WebSocket: no such table: sessions
+2025-08-13 19:05:33 - ⚠️ Lỗi xử lý dữ liệu WebSocket: no such table: sessions
+2025-08-13 19:06:40 - ⚠️ Lỗi xử lý dữ liệu WebSocket: no such table: sessions
+2025-08-13 19:07:51 - ⚠️ Lỗi xử lý dữ liệu WebSocket: no such table: sessions
+2025-08-13 19:09:03 - ⚠️ Lỗi xử lý dữ liệu WebSocket: no such table: sessions
+2025-08-13 19:10:10 - ⚠️ Lỗi xử lý dữ liệu WebSocket: no such table: sessions
+2025-08-13 19:11:36 - ⚠️ Lỗi xử lý dữ liệu WebSocket: no such table: sessions
+2025-08-13 19:12:36 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'Phien'
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:36 - Đã gửi dự đoán đến 0 người dùng
+2025-08-13 19:12:41 - Bot đã được bật bởi admin.
+2025-08-13 19:13:05 - Admin 7133191568 đã tạo key 'vinh-c1e064d7' với giới hạn 1, thời hạn None.
+2025-08-13 19:13:17 - Bot đã được bật bởi admin.
+2025-08-13 19:13:31 - Admin 7133191568 đã tạo key 'vinh-fd69842a' với giới hạn 1, thời hạn None.
+2025-08-13 19:13:40 - Đã gửi dự đoán đến 1 người dùng
+2025-08-13 19:13:58 - Admin 6381480476 đã tạo key 'donekhach1ngay-905dfc26' với giới hạn 1, thời hạn 2025-08-14 19:13:57.
+2025-08-13 19:14:27 - Bot đã được bật bởi admin.
+2025-08-13 19:14:55 - Đã gửi dự đoán đến 3 người dùng
+2025-08-13 19:16:05 - Đã gửi dự đoán đến 3 người dùng
+2025-08-13 19:17:19 - Đã gửi dự đoán đến 3 người dùng
+2025-08-13 19:18:01 - Admin 7133191568 đã tạo key 'caytopsw-5c80e52e' với giới hạn 1, thời hạn None.
+2025-08-13 19:18:24 - Đã gửi dự đoán đến 3 người dùng
+2025-08-13 19:19:35 - Đã gửi dự đoán đến 3 người dùng
+2025-08-13 19:20:44 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'xỉu'
+2025-08-13 19:21:54 - Đã gửi dự đoán đến 4 người dùng
+2025-08-13 19:23:06 - Đã gửi dự đoán đến 4 người dùng
+2025-08-13 19:24:14 - Đã gửi dự đoán đến 4 người dùng
+2025-08-13 19:25:25 - Đã gửi dự đoán đến 4 người dùng
+2025-08-13 19:26:40 - Đã gửi dự đoán đến 4 người dùng
+2025-08-13 19:27:48 - Đã gửi dự đoán đến 4 người dùng
+2025-08-13 19:28:59 - Đã gửi dự đoán đến 4 người dùng
+2025-08-13 19:30:06 - Đã gửi dự đoán đến 4 người dùng
+2025-08-13 19:31:17 - Đã gửi dự đoán đến 4 người dùng
+2025-08-13 19:32:24 - Đã gửi dự đoán đến 4 người dùng
+2025-08-13 19:32:40 - Admin 6381480476 đã tạo key 'donekhach1ngay-b2c60965' với giới hạn 1, thời hạn 2025-08-14 19:32:39.
+2025-08-13 19:33:36 - Đã gửi dự đoán đến 4 người dùng
+2025-08-13 19:34:50 - Đã gửi dự đoán đến 5 người dùng
+2025-08-13 19:36:01 - Đã gửi dự đoán đến 5 người dùng
+2025-08-13 19:37:01 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-13 19:38:18 - Đã gửi dự đoán đến 5 người dùng
+2025-08-13 19:39:29 - Đã gửi dự đoán đến 5 người dùng
+2025-08-13 19:40:31 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'xỉu'
+2025-08-13 19:41:48 - Đã gửi dự đoán đến 5 người dùng
+2025-08-13 19:42:54 - Đã gửi dự đoán đến 5 người dùng
+2025-08-13 19:44:01 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-13 19:45:12 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-13 19:46:19 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-13 19:47:31 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-13 19:48:42 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-13 19:49:54 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-13 19:51:06 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-13 19:52:12 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-13 19:53:19 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-13 19:54:30 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-13 19:55:42 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-13 19:56:54 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-13 19:57:50 - Bot đã được bật bởi admin.
+2025-08-13 19:58:05 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-13 19:59:12 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-13 19:59:18 - Admin 6381480476 đã tạo key 'alo-7fb6dfd9' với giới hạn 10000, thời hạn None.
+2025-08-13 19:59:42 - Bot đã được bật cho người dùng 6381480476.
+2025-08-13 20:00:30 - Đã gửi dự đoán đến 6 người dùng
+2025-08-13 20:01:36 - Đã gửi dự đoán đến 6 người dùng
+2025-08-13 20:02:42 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'xỉu'
+2025-08-13 20:03:26 - Bot đã được bật cho người dùng 6381480476.
+2025-08-13 20:03:59 - Đã gửi dự đoán đến 6 người dùng
+2025-08-13 20:05:11 - Đã gửi dự đoán đến 6 người dùng
+2025-08-13 20:06:12 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-13 20:07:30 - Đã gửi dự đoán đến 6 người dùng
+2025-08-13 20:08:31 - Bot đã được tắt cho người dùng -1002726375778.
+2025-08-13 20:08:40 - Đã gửi dự đoán đến 5 người dùng
+2025-08-13 20:08:53 - Bot đã được tắt cho người dùng -1002726375778.
+2025-08-13 20:09:46 - Đã gửi dự đoán đến 5 người dùng
+2025-08-13 20:10:22 - Admin 7133191568 đã tạo key 'vinh-a8d02c40' với giới hạn 1, thời hạn 2025-08-14 20:10:21.
+2025-08-13 20:10:59 - Đã gửi dự đoán đến 6 người dùng
+2025-08-13 20:12:05 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'xỉu'
+2025-08-13 20:13:16 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'xỉu'
+2025-08-13 20:14:29 - Đã gửi dự đoán đến 6 người dùng
+2025-08-13 20:15:41 - Đã gửi dự đoán đến 6 người dùng
+2025-08-13 20:16:41 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-13 20:18:00 - Đã gửi dự đoán đến 6 người dùng
+2025-08-13 20:19:11 - Đã gửi dự đoán đến 6 người dùng
+2025-08-13 20:20:11 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'xỉu'
+2025-08-13 20:21:04 - Bot đã được tắt cho người dùng -1002726375778.
+2025-08-13 20:21:33 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'xỉu'
+2025-08-13 20:22:29 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'xỉu'
+2025-08-13 20:23:46 - Đã gửi dự đoán đến 5 người dùng
+2025-08-13 21:14:21 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'Phien'
+2025-08-13 21:14:26 - Đã gửi dự đoán đến 5 người dùng
+2025-08-13 21:14:31 - Đã gửi dự đoán đến 5 người dùng
+2025-08-13 21:14:36 - Đã gửi dự đoán đến 5 người dùng
+2025-08-13 21:14:41 - Đã gửi dự đoán đến 5 người dùng
+2025-08-13 21:14:46 - Đã gửi dự đoán đến 5 người dùng
+2025-08-13 21:14:51 - Đã gửi dự đoán đến 5 người dùng
+2025-08-13 21:14:56 - Đã gửi dự đoán đến 5 người dùng
+2025-08-13 21:15:01 - Đã gửi dự đoán đến 5 người dùng
+2025-08-13 21:15:06 - Đã gửi dự đoán đến 5 người dùng
+2025-08-13 21:15:06 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-13 21:15:11 - Đã gửi dự đoán đến 5 người dùng
+2025-08-13 21:15:16 - Đã gửi dự đoán đến 5 người dùng
+2025-08-13 21:15:21 - Đã gửi dự đoán đến 5 người dùng
+2025-08-13 21:15:26 - Đã gửi dự đoán đến 5 người dùng
+2025-08-13 21:15:31 - Đã gửi dự đoán đến 5 người dùng
+2025-08-13 21:15:31 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-13 21:15:31 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-13 21:15:36 - Đã gửi dự đoán đến 5 người dùng
+2025-08-13 21:15:41 - Đã gửi dự đoán đến 5 người dùng
+2025-08-13 21:15:46 - Đã gửi dự đoán đến 5 người dùng
+2025-08-13 21:15:51 - Đã gửi dự đoán đến 5 người dùng
+2025-08-13 21:15:56 - Đã gửi dự đoán đến 5 người dùng
+2025-08-13 21:16:01 - Đã gửi dự đoán đến 5 người dùng
+2025-08-13 21:16:06 - Đã gửi dự đoán đến 5 người dùng
+2025-08-13 21:16:06 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-13 21:16:11 - Đã gửi dự đoán đến 5 người dùng
+2025-08-13 21:16:16 - Đã gửi dự đoán đến 5 người dùng
+2025-08-13 21:16:21 - Đã gửi dự đoán đến 5 người dùng
+2025-08-13 21:16:26 - Đã gửi dự đoán đến 5 người dùng
+2025-08-13 21:16:31 - Đã gửi dự đoán đến 5 người dùng
+2025-08-13 21:16:36 - Đã gửi dự đoán đến 5 người dùng
+2025-08-13 21:16:41 - Đã gửi dự đoán đến 5 người dùng
+2025-08-13 21:16:46 - Đã gửi dự đoán đến 5 người dùng
+2025-08-13 21:16:51 - Đã gửi dự đoán đến 5 người dùng
+2025-08-13 21:16:56 - Đã gửi dự đoán đến 5 người dùng
+2025-08-13 21:17:01 - Đã gửi dự đoán đến 5 người dùng
+2025-08-13 21:17:06 - Đã gửi dự đoán đến 5 người dùng
+2025-08-13 21:17:11 - Đã gửi dự đoán đến 5 người dùng
+2025-08-13 21:17:11 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-13 21:17:11 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-13 21:17:16 - Đã gửi dự đoán đến 5 người dùng
+2025-08-13 21:17:21 - Đã gửi dự đoán đến 5 người dùng
+2025-08-13 21:17:26 - Đã gửi dự đoán đến 5 người dùng
+2025-08-13 21:17:31 - Đã gửi dự đoán đến 5 người dùng
+2025-08-13 21:17:36 - Đã gửi dự đoán đến 5 người dùng
+2025-08-13 21:17:41 - Đã gửi dự đoán đến 5 người dùng
+2025-08-13 21:18:41 - Đã gửi dự đoán đến 5 người dùng
+2025-08-13 21:19:47 - Đã gửi dự đoán đến 5 người dùng
+2025-08-13 21:21:01 - Đã gửi dự đoán đến 5 người dùng
+2025-08-13 21:22:10 - Đã gửi dự đoán đến 5 người dùng
+2025-08-13 21:23:22 - Đã gửi dự đoán đến 5 người dùng
+2025-08-13 21:24:33 - Đã gửi dự đoán đến 5 người dùng
+2025-08-13 21:25:40 - Đã gửi dự đoán đến 5 người dùng
+2025-08-13 21:26:47 - Đã gửi dự đoán đến 5 người dùng
+2025-08-13 21:27:58 - Đã gửi dự đoán đến 5 người dùng
+2025-08-13 21:29:00 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-13 21:30:11 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-13 21:31:13 - Bot đã được bật bởi admin.
+2025-08-13 21:31:28 - Đã gửi dự đoán đến 4 người dùng
+2025-08-13 21:32:39 - Đã gửi dự đoán đến 4 người dùng
+2025-08-13 21:33:31 - Bot đã được bật bởi admin.
+2025-08-13 21:33:37 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'Phien'
+2025-08-13 21:33:38 - Bot đã được bật bởi admin.
+2025-08-13 21:33:39 - Admin 7133191568 đã tạo key 'vinh-103825a6' với giới hạn 1, thời hạn None.
+2025-08-13 21:33:46 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'xỉu'
+2025-08-13 21:34:20 - Admin 7133191568 đã tạo key 'vinh-9ae559e8' với giới hạn 1, thời hạn None.
+2025-08-13 21:34:32 - Bot đã được bật bởi admin.
+2025-08-13 21:34:46 - Bot đã được bật bởi admin.
+2025-08-13 21:34:58 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'xỉu'
+2025-08-13 21:36:04 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'xỉu'
+2025-08-13 21:36:24 - Bot đã được bật bởi admin.
+2025-08-13 21:36:25 - Bot đã được bật bởi admin.
+2025-08-13 21:36:39 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'Phien'
+2025-08-13 21:37:16 - Đã gửi dự đoán đến 5 người dùng
+2025-08-13 21:38:29 - Đã gửi dự đoán đến 5 người dùng
+2025-08-13 21:39:34 - Đã gửi dự đoán đến 5 người dùng
+2025-08-13 21:40:46 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'xỉu'
+2025-08-13 21:42:05 - Đã gửi dự đoán đến 5 người dùng
+2025-08-13 21:43:09 - Đã gửi dự đoán đến 5 người dùng
+2025-08-14 09:47:47 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'Phien'
+2025-08-14 09:47:53 - Đã gửi dự đoán đến 5 người dùng
+2025-08-14 09:47:57 - Đã gửi dự đoán đến 4 người dùng
+2025-08-14 09:48:01 - Đã gửi dự đoán đến 4 người dùng
+2025-08-14 09:48:01 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'xỉu'
+2025-08-14 09:48:05 - Đã gửi dự đoán đến 4 người dùng
+2025-08-14 09:48:09 - Đã gửi dự đoán đến 4 người dùng
+2025-08-14 09:48:13 - Đã gửi dự đoán đến 4 người dùng
+2025-08-14 09:48:16 - Admin 7133191568 đã tạo key 'vinh-a593ef4e' với giới hạn 2, thời hạn None.
+2025-08-14 09:48:17 - Đã gửi dự đoán đến 4 người dùng
+2025-08-14 09:48:21 - Đã gửi dự đoán đến 4 người dùng
+2025-08-14 09:48:25 - Đã gửi dự đoán đến 4 người dùng
+2025-08-14 09:48:29 - Đã gửi dự đoán đến 4 người dùng
+2025-08-14 09:48:34 - Đã gửi dự đoán đến 5 người dùng
+2025-08-14 09:48:40 - Đã gửi dự đoán đến 6 người dùng
+2025-08-14 09:48:47 - Đã gửi dự đoán đến 6 người dùng
+2025-08-14 09:48:54 - Đã gửi dự đoán đến 6 người dùng
+2025-08-14 09:48:54 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-14 09:49:00 - Đã gửi dự đoán đến 6 người dùng
+2025-08-14 09:49:06 - Đã gửi dự đoán đến 6 người dùng
+2025-08-14 09:49:12 - Đã gửi dự đoán đến 6 người dùng
+2025-08-14 09:49:18 - Đã gửi dự đoán đến 6 người dùng
+2025-08-14 09:49:18 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'xỉu'
+2025-08-14 09:49:18 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'xỉu'
+2025-08-14 09:49:27 - Đã gửi dự đoán đến 6 người dùng
+2025-08-14 09:49:33 - Đã gửi dự đoán đến 6 người dùng
+2025-08-14 09:49:39 - Đã gửi dự đoán đến 6 người dùng
+2025-08-14 09:49:45 - Đã gửi dự đoán đến 6 người dùng
+2025-08-14 09:49:51 - Đã gửi dự đoán đến 6 người dùng
+2025-08-14 09:49:57 - Đã gửi dự đoán đến 6 người dùng
+2025-08-14 09:50:04 - Đã gửi dự đoán đến 6 người dùng
+2025-08-14 09:50:04 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-14 09:50:04 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-14 09:50:04 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-14 09:50:04 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-14 09:50:04 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-14 09:50:04 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-14 09:50:04 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-14 09:50:04 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-14 09:50:04 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-14 09:50:04 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-14 09:50:04 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-14 09:50:04 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-14 09:50:04 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-14 09:50:04 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-14 09:50:04 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-14 09:50:04 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-14 09:50:04 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-14 09:50:04 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-14 09:50:04 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-14 09:50:04 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-14 09:50:04 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-14 09:50:04 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-14 09:50:04 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-14 09:50:04 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-14 09:50:04 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-14 09:50:04 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-14 09:50:04 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-14 09:50:04 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-14 09:50:04 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-14 09:50:04 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-14 09:50:04 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-14 09:50:04 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-14 09:50:04 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-14 09:50:04 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-14 09:50:04 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-14 09:50:04 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-14 09:50:04 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-14 09:50:04 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-14 09:50:04 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-14 09:50:04 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-14 09:50:04 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-14 09:50:04 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-14 09:50:04 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-14 09:50:04 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-14 09:50:04 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-14 09:50:04 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-14 09:50:04 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-14 09:50:04 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-14 09:50:04 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-14 09:50:04 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-14 09:50:04 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-14 09:50:04 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-14 09:50:04 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-14 09:50:04 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-14 09:50:04 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-14 09:50:04 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-14 09:50:04 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-14 09:50:04 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-14 09:50:04 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-14 09:50:04 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-14 09:50:04 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-14 09:50:04 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-14 09:50:04 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-14 09:50:04 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-14 09:50:04 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-14 09:50:04 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-14 09:50:04 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-14 09:50:04 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-14 09:50:04 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-14 09:50:04 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-14 09:50:04 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'tài'
+2025-08-14 09:51:11 - Bot đã được bật bởi admin.
+2025-08-14 09:54:03 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'Phien'
+2025-08-14 09:54:35 - Bot đã được bật bởi admin.
+2025-08-14 10:09:31 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'Phien'
+2025-08-14 10:09:48 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'Phien'
+2025-08-14 10:21:18 - Bot đã được bật bởi admin.
+2025-08-14 10:21:31 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'Phien'
+2025-08-14 10:22:51 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'Phien'
+2025-08-14 10:28:16 - Bot đã được bật bởi admin.
+2025-08-14 10:28:29 - Admin 7133191568 đã tạo key 'vinh-78281c65' với giới hạn 1, thời hạn None.
+2025-08-14 10:28:37 - Bot đã được bật bởi admin.
+2025-08-14 11:05:52 - ⚠️ Lỗi xử lý dữ liệu WebSocket: 'Phien'
